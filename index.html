@@ -99,6 +99,10 @@ main>div{animation:vf .45s ease}
 .pill{transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}.pill:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
 .stats>div{transition:border-color .3s}.stats>div:hover{border-color:var(--red)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+body{overflow-x:clip}img,video{max-width:100%}
+.ways b,.fg a,footer a{overflow-wrap:anywhere}.ways a{min-width:0}.fg>div,.cards>*,.split>*,.contact .wrap>*{min-width:0}
+@media (max-width:1000px){.cards[style],.fg[style]{grid-template-columns:1fr 1fr!important}}
+@media (max-width:640px){.cards[style],.fg[style],.fg{grid-template-columns:1fr!important}.cards{grid-template-columns:1fr}.wrap{padding-left:18px;padding-right:18px}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
